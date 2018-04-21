@@ -35,8 +35,8 @@ File dịch xong xin vui lòng commit vào branch tương ứng hoặc gửi qua
    Admin sẽ liên hệ với PostgreSQL community để merge file po vào PostgreSQL.
 
 # Tham khảo
-## Project được quản lý trên link github bên dưới:   
-
+## Repository   
+   Project được quản lý trên link github bên dưới:   
    [https://github.com/PostgreSQL-Vietnam/pgtranslation](https://github.com/PostgreSQL-Vietnam/pgtranslation)
 
    Mỗi branch quản lý một dự án dịch cho một phiên bản PostgreSQL.
