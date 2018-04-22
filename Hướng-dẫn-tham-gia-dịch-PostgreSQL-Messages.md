@@ -8,7 +8,8 @@ Chuẩn bị môi trường như bên dưới.
 2. Cài đặt tool PoEdit    
 3. Clone hoặc download đối tượng dịch   
 Clone hoặc download branch (mỗi branch tương ứng cho một phiên bản PostgreSQL) tương ứng từ repository.    
-branch cho phiên bản PostgreSQL 10: [pgtranslation/tree/PG10](https://github.com/PostgreSQL-Vietnam/pgtranslation/tree/PG10)
+Branch cho phiên bản PostgreSQL 10: [pgtranslation/tree/PG10](https://github.com/PostgreSQL-Vietnam/pgtranslation/tree/PG10)
+Branch cho phiên bản PostgreSQL 11: [pgtranslation/tree/PG11](https://github.com/PostgreSQL-Vietnam/pgtranslation/tree/PG11)
 ![pgvn messages repository](https://www.postgresql.vn/images/pg_translate1.jpg)
 Đối tượng dịch là những file .po (hiện tại có 23 file) trong thư mục sau giải nén (hoặc clone) của bạn tải về.    
 ![Đối tượng file cần dịch](https://www.postgresql.vn/images/pg_translate2.jpg)     
@@ -16,7 +17,7 @@ branch cho phiên bản PostgreSQL 10: [pgtranslation/tree/PG10](https://github.
 Nếu sử dụng git để clone/commit bạn tham khảo như bên dưới nhé.
 ```bash
 $ # clone
-$ git clone -b PG10 https://bocap@github.com/PostgreSQL-Vietnam/pgtranslation.git
+$ git clone -b PG11 https://bocap@github.com/PostgreSQL-Vietnam/pgtranslation.git
 $
 $ # kiểm tra nội dung commit 
 $ git diff
@@ -25,7 +26,7 @@ $ # commit
 $ git commit -a -m "comment của bạn về file commit"
 $ 
 $ # push lên git hub
-$ git push https://<tên user github của bạn>@github.com/PostgreSQL-Vietnam/pgtranslation.git PG10
+$ git push https://<tên user github của bạn>@github.com/PostgreSQL-Vietnam/pgtranslation.git PG11
 ```
 
 4. Đăng ký tài khoản trello    
