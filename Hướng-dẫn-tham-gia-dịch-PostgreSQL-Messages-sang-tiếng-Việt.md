@@ -1,4 +1,7 @@
-Hướng dẫn tham gia dịch messages của PostgreSQL qua tiếng Việt.
+Chào các bạn. Cộng đồng đang có project dịch messages của PostgreSQL sang tiếng Việt.    
+Rất vui được bạn quan tâm và tham gia. **Tên của bạn có thể được đưa vào một phần của PostgreSQL**.    
+
+Xin vui lòng tham khảo hướng dẫn bên dưới nếu bạn quan tâm.     
 # Cách thức dịch    
 1. Chuẩn bị môi trường soạn thảo.   
 Chuẩn bị môi trường như bên dưới.
