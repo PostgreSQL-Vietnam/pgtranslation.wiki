@@ -11,7 +11,7 @@ Chuẩn bị môi trường như bên dưới.
 2. Cài đặt tool PoEdit    
 3. Clone hoặc download đối tượng dịch   
 Clone hoặc download branch (mỗi branch tương ứng cho một phiên bản PostgreSQL) tương ứng từ repository.    
-Branch cho phiên bản PostgreSQL 10: [pgtranslation/tree/PG10](https://github.com/PostgreSQL-Vietnam/pgtranslation/tree/PG10)    
+Đối tượng dịch hiện tại là PostgreSQL 11.    
 Branch cho phiên bản PostgreSQL 11: [pgtranslation/tree/PG11](https://github.com/PostgreSQL-Vietnam/pgtranslation/tree/PG11)
 ![pgvn messages repository](https://www.postgresql.vn/images/pg_translate1.jpg)
 Đối tượng dịch là những file .po (hiện tại có 23 file) trong thư mục sau giải nén (hoặc clone) của bạn tải về.    
