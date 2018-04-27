@@ -2,6 +2,9 @@ Chào các bạn. Cộng đồng đang có project dịch messages của Postgre
 Rất vui được bạn quan tâm và tham gia. **Tên của bạn có thể được đưa vào một phần của PostgreSQL**.    
 
 Xin vui lòng tham khảo hướng dẫn bên dưới nếu bạn quan tâm.     
+# News    
+* (27/04/2018)Tiến độ dịch đã được cập nhật trên **[website của cộng đồng](https://www.postgresql.vn/tmp/progress.html)**.    
+
 # Cách thức dịch    
 1. Chuẩn bị môi trường soạn thảo.   
 Chuẩn bị môi trường như bên dưới.
