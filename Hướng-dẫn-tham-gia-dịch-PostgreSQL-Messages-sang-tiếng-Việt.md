@@ -24,7 +24,12 @@ Nếu sử dụng git để clone/commit bạn tham khảo như bên dưới nh�
 ```bash
 $ # clone
 $ git clone -b PG11 https://bocap@github.com/PostgreSQL-Vietnam/pgtranslation.git
-$
+$ 
+$ # dịch file po
+$ # git pull để cập nhật trạng thái của repository. 
+$ # Nếu không làm việc này có thể bạn sẽ không commit được vì revision của bạn nhỏ hơn với bên github
+$ git pull
+$ 
 $ # kiểm tra nội dung commit 
 $ git diff
 $ 
