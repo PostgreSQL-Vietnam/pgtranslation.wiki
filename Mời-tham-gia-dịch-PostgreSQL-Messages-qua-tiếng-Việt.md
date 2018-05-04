@@ -1,7 +1,8 @@
 Chào các bạn. Cộng đồng đang thực hiện project dịch messages của PostgreSQL sang tiếng Việt.    
-Rất vui được bạn quan tâm và tham gia. **Tên của bạn có thể được đưa vào một phần của PostgreSQL**.    
+Rất vui được bạn quan tâm và tham gia.    
+**Tên của bạn có thể được đưa vào một phần của PostgreSQL**.    
 
-Xin vui lòng tham khảo hướng dẫn bên dưới nếu bạn quan tâm.     
+Xin vui lòng tham khảo hướng dẫn bên dưới để thực hiện hoặc [Liên hệ với nhóm dịch](mailto:pgvn_translators@postgresql.vn) nếu bạn quan tâm.     
 # News    
 * (27/04/2018)Tiến độ dịch đã được cập nhật trên **[website của cộng đồng](https://www.postgresql.vn/tmp/progress.html)**.    
 
