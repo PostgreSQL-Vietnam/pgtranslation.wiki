@@ -1,4 +1,4 @@
-Chào các bạn. Cộng đồng đang có project dịch messages của PostgreSQL sang tiếng Việt.    
+Chào các bạn. Cộng đồng đang thực hiện project dịch messages của PostgreSQL sang tiếng Việt.    
 Rất vui được bạn quan tâm và tham gia. **Tên của bạn có thể được đưa vào một phần của PostgreSQL**.    
 
 Xin vui lòng tham khảo hướng dẫn bên dưới nếu bạn quan tâm.     
@@ -43,7 +43,7 @@ $ git push https://<tên user github của bạn>@github.com/PostgreSQL-Vietnam/
 4. Đăng ký tài khoản trello    
 Để nội dung dịch không trùng lặp nhau. Dự án quản lý phân công công việc bằng tool trello.    
 Bạn đăng ký tài khoản trên: [https://trello.com/](https://trello.com/)    
-Admin sẽ invite bạn vào dự án.
+[Liên hệ với nhóm dịch](mailto:pgvn_translators@postgresql.vn) Admin sẽ invite bạn vào dự án.
 
 5. Sử dụng trello để đánh dấu file po muốn dịch   
 Các task thực hiện dịch file po đã được liệt kê trong dự án trên trello.    
