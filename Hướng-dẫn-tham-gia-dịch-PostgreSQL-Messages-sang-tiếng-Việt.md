@@ -53,7 +53,7 @@ Bạn muốn dịch file nào thì chọn file đó trong mục "To Do". Chọn 
 Sử dụng tool PoEdit để thực hiện dịch file po đã chọn trên mục 5.
     6.1 Soạn thảo header cho file po
         Trước khi dịch messages bằng PoEdit tool bạn thực bạn mở file .po bằng trình soạn thảo bình thường như notepad++ rồi điền thông tin 3 trường như bên dưới (Tên của bạn sẽ được để lại trên phần mềm PostgreSQL).    
-> "# FIRST AUTHOR <EMAIL@ADDRESS>, 2018." thành "# FIRST AUTHOR <email của bạn>, 2018."     
+> "# FIRST AUTHOR <EMAIL@ADDRESS>, 2018." thành "# FIRST AUTHOR <email của bạn>, 2018.". Nếu nhiều người cùng dịch hãy viết tên tất cả các bạn ở đây.    
 > "Language-Team: \n" thành "Language-Team: pgvn_translators@postgresql.vn\n"     
 > "Last-Translator: \n" thành "Last-Translator: <email của bạn>\n"     
 
