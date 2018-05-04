@@ -47,7 +47,7 @@ Bạn đăng ký tài khoản trên: [https://trello.com/](https://trello.com/)
 
 5. Sử dụng trello để đánh dấu file po muốn dịch   
 Các task thực hiện dịch file po đã được liệt kê trong dự án trên trello.    
-Bạn muốn dịch file nào thì chọn file đó trong mục "To Do". Chọn members là bạn rồi kéo qua bên "Doing" (Comment thêm nội dung tiến độ được vào thì tốt).
+Bạn muốn dịch file nào thì chọn file đó trong mục "To Do". Chọn members là bạn rồi kéo qua bên "Doing" (Comment thêm nội dung tiến độ được vào thì tốt). Có thể nhiều bạn cùng dịch một file po, hãy thảo luận phân trong trên task tương ứng trên trello.
 ![Giao diện trello](https://www.postgresql.vn/images/pg_translate3.jpg)
 6. Thực hiện dịch   
 Sử dụng tool PoEdit để thực hiện dịch file po đã chọn trên mục 5.
